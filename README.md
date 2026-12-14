@@ -8,6 +8,8 @@ Landing page da campanha **Comece 2027 de carro novo** (Cajazeiras-PB). Site est
 - `fotos/` — fotos originais, uma pasta por veículo.
 - `ferramentas/` — gerador da página, estilos, scripts e teste automático.
 
+Publicado em https://mvveiculoscz.vercel.app (a Vercel atualiza sozinha a cada envio à branch `main`; o `vercel.json` aponta para `site/`).
+
 ## Ver no computador
     python -m http.server 8765 --directory site
 

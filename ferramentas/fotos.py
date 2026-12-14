@@ -58,7 +58,7 @@ def woff(ttf, destino):
 
 
 def main():
-    origens = sorted(FOTOS.glob("*/[0-9]*.jpg")  # as artes (banner.jpg) não vão para o site)
+    origens = sorted(FOTOS.glob("*/[0-9]*.jpg"))  # as artes (banner.jpg) não vão para o site
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(converter, origens))
 
@@ -68,6 +68,10 @@ def main():
                     str(SITE / "img" / "icone.png")], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(logo), "-vf", "scale=64:64",
                     str(SITE / "img" / "favicon.png")], check=True)
+    # imagem que aparece quando o link é compartilhado
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(FOTOS / "compass-s-2020" / "01.jpg"),
+                    "-vf", "scale=800:-2,crop=800:800:0:(ih-800)*0.6", "-q:v", "5", "-map_metadata", "-1",
+                    str(SITE / "img" / "capa.jpg")], check=True)
     if FONTE.exists():  # o .woff pronto já está em site/fontes
         woff(FONTE, SITE / "fontes" / "anton.woff")
 

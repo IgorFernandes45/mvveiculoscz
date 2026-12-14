@@ -21,6 +21,7 @@ FONE_TXT = "(83) 9 9953-0290"
 ENDERECO = "Avenida Júlio Marques, 525 — Cajazeiras-PB"
 MAPA = "https://www.google.com/maps/search/?api=1&query=" + quote("MV Veículos, Avenida Júlio Marques, 525, Cajazeiras - PB")
 INSTA = "https://www.instagram.com/mvveiculoscz"
+ENDERECO_SITE = "https://mvveiculoscz.vercel.app/"
 
 # pasta -> (nome exibido, categoria, destaques)
 CARROS = {
@@ -186,7 +187,9 @@ def main():
 <meta property="og:type" content="website">
 <meta property="og:title" content="Comece 2027 de carro novo | MV Veículos">
 <meta property="og:description" content="Transferência grátis + tanque cheio. Financiamos em até 60x.">
-<meta property="og:image" content="{img(vitrine[0], '01', 'm')}">
+<meta property="og:url" content="{ENDERECO_SITE}">
+<meta property="og:image" content="{ENDERECO_SITE}img/capa.jpg">
+<link rel="canonical" href="{ENDERECO_SITE}">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icone.png">
 <link rel="preload" href="fontes/anton.woff" as="font" type="font/woff" crossorigin>
