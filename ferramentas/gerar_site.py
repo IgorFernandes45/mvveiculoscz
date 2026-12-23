@@ -31,6 +31,10 @@ CARROS = {
     "strada-volcano-2023": ("Fiat Strada Volcano Automática", "picape", ["Automática", "Motor 1.3"]),
     "virtus-tsi-2024": ("VW Virtus 1.0 TSI Turbo", "seda", ["Turbo", "Manual"]),
     "argo-drive-2025": ("Fiat Argo Drive", "hatch", []),
+    "montana-lt-turbo-2026": ("Chevrolet Montana LT Turbo", "picape", ["Garantia de fábrica", "Turbo", "Completo"]),
+    "onix-lt-2016": ("Chevrolet Onix LT 1.0", "hatch", ["Único dono", "Motor 1.0"]),
+    "gol-g5-2012": ("VW Gol G5 Trend 1.0", "hatch",
+                    ["Completo", "Chave canivete", "Farol de milha", "Jogo de rodas"]),
     "voyage-2022": ("VW Voyage Comfortline", "seda", ["Automático"]),
     "renegade-2018": ("Jeep Renegade Flex", "suv", ["Flex"]),
     "doblo-2015": ("Fiat Doblò 1.4", "familia", ["7 lugares"]),
@@ -53,7 +57,7 @@ CARROS = {
 CATEGORIAS = [("todos", "Todos"), ("hatch", "Hatch"), ("seda", "Sedã"), ("suv", "SUV"),
               ("picape", "Picape"), ("familia", "Família"), ("moto", "Moto")]
 NOME_CAT = dict(CATEGORIAS)
-VITRINE = ["compass-s-2020", "strada-volcano-2023", "toro-volcano-2018", "hilux-srv-2012", "virtus-tsi-2024"]
+VITRINE = ["montana-lt-turbo-2026", "strada-volcano-2023", "toro-volcano-2018", "hilux-srv-2012", "virtus-tsi-2024"]
 VISIVEIS = 8
 
 ICONE_ZAP = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 '

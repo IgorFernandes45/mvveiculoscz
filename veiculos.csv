@@ -1,5 +1,6 @@
 ﻿pasta_fotos;veiculo;ano;preco_de;preco_por;km;destaques;observacao
 compass-s-2020;Jeep Compass S Diesel (teto solar);2020;105900;99900;118000;4x4, rodas aro 20, teto solar, único dono, completo;
+montana-lt-turbo-2026;Chevrolet Montana LT Turbo;2026;117900;114900;;completo, garantia de fábrica;
 toro-volcano-2018;Fiat Toro Volcano Diesel 4x4 (branca);2018;98900;94900;101000;;
 hilux-srv-2012;Toyota Hilux SRV Diesel;2012;132900;127900;180000;;
 strada-volcano-2023;Fiat Strada Volcano Automática (1.3);2023;118000;113900;47000;;
@@ -10,12 +11,14 @@ renegade-2018;Jeep Renegade Flex;2018;72900;67900;74000;;
 doblo-2015;Fiat Doblò 1.4 (7 lugares);2015;63900;58900;130000;7 lugares;
 fiat-500-sport-2012;Fiat 500 Sport Automático;2012;58900;54900;;;
 voyage-2016;VW Voyage 1.6 Comfortline;2016;55900;51900;128000;;
+onix-lt-2016;Chevrolet Onix LT 1.0;2016;52900;49900;;único dono;
 versa-2017;Nissan Versa 1.6;2017;53900;48900;74000;único dono, recibo do verde, manual e chave reserva;
 grand-siena-2014;Fiat Grand Siena Attractive 1.4 (branco);2014;49900;45900;82000;completo, livreto, manual, chave reserva, único dono;
 palio-attractive-2015;Fiat Palio Attractive 1.4 (branco);2015;48900;45900;92000;;
 palio-weekend-2016;Fiat Palio Weekend;2016;48900;44900;;;
 gol-itrend-2014;VW Gol iTrend (preto);2014;43900;39900;109000;;
 palio-attractive-2013;Fiat Palio Attractive 1.0 (preto);2013;41900;36900;116000;;
+gol-g5-2012;VW Gol G5 Trend 1.0 (vermelho);2012;38900;36900;;completo, chave canivete, farol de milha, jogo de rodas;
 gol-g4-2011;VW Gol G4 Trend 1.0 (prata);2011;37900;34900;;completo, chave canivete, farol de milha, manual e chave reserva, 4 pneus zeros, único dono;
 clio-2014;Renault Clio;2014;33900;28900;122000;;
 peugeot-207-2013;Peugeot 207 1.4;2013;33900;28900;68000;;

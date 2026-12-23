@@ -140,7 +140,7 @@ try {
   const visiveis = `[...document.querySelectorAll(".carro:not([hidden])")].map(e=>e.dataset.id)`;
   checar("Abre com 8 ofertas e botão 'ver todas'", await js(`${visiveis}.length===8&&!document.querySelector(".mais").hidden`));
   await js(`document.querySelector(".mais").click()`);
-  checar("'Ver todas' mostra as 23", (await js(visiveis)).length === 23);
+  checar("'Ver todas' mostra as 26", (await js(visiveis)).length === 26);
   let soma = 0;
   for (const c of ["hatch", "seda", "suv", "picape", "familia", "moto"]) {
     await js(`document.querySelector('.chips [data-cat="${c}"]').click()`);
@@ -148,7 +148,7 @@ try {
     soma += ids.length;
     checar(`Filtro ${c}`, ids.length > 0 && await js(`[...document.querySelectorAll(".carro:not([hidden])")].every(e=>e.dataset.cat==="${c}")`), `${ids.length} veículos`);
   }
-  checar("Categorias somam 23", soma === 23, `${soma}`);
+  checar("Categorias somam 26", soma === 26, `${soma}`);
   await js(`document.querySelector('.chips [data-cat="todos"]').click()`);
   const escolher = (s, v) => js(`(()=>{const e=document.querySelector("${s}");e.value=${JSON.stringify(v)};e.dispatchEvent(new Event(e.tagName==="SELECT"?"change":"input",{bubbles:true}))})()`);
   for (const [v, min, max] of [["0-30000", 0, 30000], ["30000-50000", 30001, 50000], ["50000-80000", 50001, 80000], ["80000-999999", 80001, 1e9]]) {
@@ -158,7 +158,7 @@ try {
     checar(`Faixa ${v}`, ids.length === certo.length && certo.every((k) => ids.includes(k)), `${ids.length} de ${certo.length}`);
   }
   await escolher("#faixa", "");
-  for (const [termo, n] of [["gol", 2], ["DIESEL", 3], ["automatico", 3], ["7 lugares", 1], ["xyz123", 0]]) {
+  for (const [termo, n] of [["gol", 3], ["onix", 1], ["montana", 1], ["DIESEL", 3], ["automatico", 3], ["7 lugares", 1], ["xyz123", 0]]) {
     await escolher("#busca", termo);
     const ids = await js(visiveis);
     checar(`Busca "${termo}"`, ids.length === n, `${ids.length}: ${ids.join(", ")}`);
@@ -187,7 +187,7 @@ try {
     if (!(r.aberta && r.fotos >= 2 && !r.quebradas && r.por === preco && r.zap.includes(preco) && r.zap.includes("5583996810201")
       && r.hash === `#carro=${pasta}` && r.marca === `1 / ${r.fotos}` && r.fechou)) problemas.push(`${pasta} ${JSON.stringify(r)}`);
   }
-  checar("23 fichas abrem, mostram fotos e preço certo e fecham", !problemas.length, problemas.join("\n"));
+  checar("26 fichas abrem, mostram fotos e preço certo e fecham", !problemas.length, problemas.join("\n"));
 
   await js(`document.querySelector('[data-abrir="compass-s-2020"]').click()`);
   await dormir(700);
@@ -228,7 +228,7 @@ try {
   await cdp("Emulation.setScriptExecutionDisabled", { value: true });
   await cdp("Page.navigate", { url: URL_BASE }); await dormir(1500);
   await cdp("Emulation.setScriptExecutionDisabled", { value: false });
-  checar("Sem JavaScript as 23 ofertas aparecem", await js(`[...document.querySelectorAll(".carro")].filter(e=>getComputedStyle(e).opacity==="1"&&e.getBoundingClientRect().height>0).length===23`));
+  checar("Sem JavaScript as 26 ofertas aparecem", await js(`[...document.querySelectorAll(".carro")].filter(e=>getComputedStyle(e).opacity==="1"&&e.getBoundingClientRect().height>0).length===26`));
 
   await abrir();
   checar("Nenhuma menção à Black Friday e nenhuma arte antiga", await js(`!/black|friday|banner/i.test(document.documentElement.outerHTML)`));
